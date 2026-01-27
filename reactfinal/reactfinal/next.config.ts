@@ -1,11 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  typescript: {
-    ignoreBuildErrors: true,  // Ignora erros TS no build Vercel
-  },
-  eslint: {
-    ignoreDuringBuilds: true, // Ignora ESLint no build Vercel
-  },
+  typescript: { ignoreBuildErrors: true },
+  eslint: { ignoreDuringBuilds: true },
+  // Fix multiple lockfiles (backend/ + reactfinal/)
+  outputFileTracingRoot: __dirname,  
 };
 
 export default nextConfig;
